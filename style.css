@@ -1,0 +1,14 @@
+body{
+    background-color: gray;
+}
+h1, #name {
+    text-align: center;
+}
+
+main {
+    width: 60%;
+    margin: auto;
+}
+ul {
+    text-align: center;
+}
